@@ -29,17 +29,23 @@ hl.monitor({
     position = "0x0",
     scale = 1.5,
 })
+-- External monitors are matched by EDID description ("desc:" + the
+-- `description` line from `hyprctl monitors`, serial optional) rather than
+-- port, so each monitor gets its own settings whichever port it's plugged in.
+-- Add a block here for any monitor whose auto-detected settings you want to
+-- override.
 hl.monitor({
-    output = "HDMI-A-1",
-    mode = "1920x1200@60",
+    output = "desc:Acer Technologies MGB270U P2",
+    mode = "2560x1440@144",
     position = "1280x0",
     scale = 1.0,
 })
--- Catch-all for anything else you plug in
+-- Catch-all for anything else you plug in: highest native resolution,
+-- placed to the right of the laptop, scale picked from the panel's DPI.
 hl.monitor({
     output = "",
-    mode = "preferred",
-    position = "auto",
+    mode = "highres",
+    position = "auto-right",
     scale = "auto",
 })
 
