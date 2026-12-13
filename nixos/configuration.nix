@@ -243,7 +243,7 @@ in
         ${config.nix.package}/bin/nix-env -p /home/jason/.local/state/nix/profiles/$p --delete-generations +16
     done
   '';
-  boot.loader.systemd-boot.configurationLimit = 16;
+  boot.loader.systemd-boot.configurationLimit = 5;
 
 
   # You can use https://search.nixos.org/ to find more packages (and options).
@@ -289,9 +289,19 @@ in
     haskell-language-server
     lazygit
     lua-language-server
+    ncdu
     neovim
     nodejs
-    python3
+    (python3.withPackages (ps: with ps; [
+      numpy
+      scipy
+      matplotlib
+      pandas
+      sympy
+      ipython
+      jupyter
+      requests
+    ]))
     ruff
     resvg
     rustc

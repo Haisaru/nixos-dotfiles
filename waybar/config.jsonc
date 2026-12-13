@@ -33,6 +33,7 @@
 		"tray",
 		"cpu",
 		"memory",
+		"custom/disk",
 		"group/pulseaudio",
 		"backlight",
 		"battery",

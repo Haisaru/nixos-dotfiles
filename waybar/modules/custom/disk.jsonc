@@ -1,0 +1,10 @@
+{
+	"custom/disk": {
+		"exec": "~/.config/waybar/scripts/disk.sh /",
+		"return-type": "json",
+		"interval": 60,
+		"min-length": 7,
+		"max-length": 7,
+		"on-click": "kitty -e ncdu -x /"
+	}
+}

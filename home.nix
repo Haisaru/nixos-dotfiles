@@ -91,6 +91,7 @@ in
     enable = true;
     defaultApplications =
       lib.genAttrs textMimeTypes (_: "nvim-kitty.desktop") // {
+        "application/pdf" = "sioyek.desktop";
         "x-scheme-handler/discord" = "vesktop.desktop";
         "x-scheme-handler/claude-cli" = "claude-code-url-handler.desktop";
       };
