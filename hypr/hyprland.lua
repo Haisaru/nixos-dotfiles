@@ -61,6 +61,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("xhost +SI:localuser:root 2>/dev/null || true")
     -- Screen off / lock on idle, lid close and loginctl lock-session (see script)
     hl.exec_cmd("/home/jason/.config/scripts/idle.sh")
+    hl.exec_cmd("/home/jason/.config/scripts/battery-notify.sh")
 end)
 
 -- Waybar doesn't redraw correctly when outputs are hotplugged (new monitors

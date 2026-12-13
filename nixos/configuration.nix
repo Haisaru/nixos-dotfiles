@@ -127,7 +127,7 @@ in
   services.libinput.enable = true;
 
   # Chinese (Rime) and Japanese (Mozc) input via fcitx5.
-  # Ctrl+Space toggles, or click the waybar module to cycle.
+  # Ctrl+Space toggles; the fcitx5 tray icon shows/switches the current IM.
   i18n.inputMethod = {
     enable = true;
     type = "fcitx5";

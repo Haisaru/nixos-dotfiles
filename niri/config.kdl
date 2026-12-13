@@ -145,6 +145,7 @@ spawn-sh-at-startup "dbus-update-activation-environment --systemd --all"
 spawn-sh-at-startup "xhost +SI:localuser:root 2>/dev/null || true"
 // Screen off / lock on idle, lid close and loginctl lock-session (see script)
 spawn-at-startup "/home/jason/.config/scripts/idle.sh"
+spawn-at-startup "/home/jason/.config/scripts/battery-notify.sh"
 
 hotkey-overlay {
     skip-at-startup
